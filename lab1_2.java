@@ -155,13 +155,20 @@ public class lab1_2 {
         }
 
         //Q12------------------------------------------------------------------------
+       try{
         System.out.println("input The second ");
         int seconds = input.nextInt();
         int hours = seconds / 3600;
         int minutes = (seconds % 3600) / 60;
         int ramainingSocnd = seconds % 60;
         System.out.printf("%02d:%02d:%02d%n", hours, minutes, seconds);
-
+        } catch (InputMismatchException e) {
+            System.out.println("please enter number ");
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        } finally {
+            System.out.println("again please enter number");
+        }
         //Q13--------------------------------------------------------------------------
        try {
            System.out.println("Enter first number ");
@@ -236,7 +243,8 @@ public class lab1_2 {
 
 
         //Q16--------------------------------------------------------------------
-        int num = 0;
+      try{
+          int num = 0;
         int reversenum = 0;
         System.out.println("Input your number and press enter: ");
         num = input.nextInt();
@@ -247,6 +255,13 @@ public class lab1_2 {
         }
 
         System.out.println("Reverse of input number is: " + reversenum);
+           } catch (InputMismatchException e) {
+            System.out.println("please enter number ");
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        } finally {
+            System.out.println("again please enter number");
+        }
 
         //Q17----------------------------------------------------------------------
        try {
